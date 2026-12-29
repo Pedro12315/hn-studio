@@ -401,3 +401,21 @@ footer p {
     color: #d6ad78;
     letter-spacing: 4px;
 }
+
+/* CONTACT CTA */
+.contact .hero-buttons {
+    margin-top: 30px;
+}
+
+.contact .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 220px;
+}
+
+.contact .button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(146, 44, 255, .3);
+}
