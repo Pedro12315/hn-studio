@@ -3,171 +3,434 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="HN Studio — criação de sites modernos, responsivos e personalizados.">
-    <title>HN Studio | Web Design & Development</title>
-    <link rel="stylesheet" href="css/style.css?v=2">
+
+    <title>HN Studio — Experiências Digitais</title>
+    <meta name="description" content="A HN Studio desenvolve sites modernos, responsivos e personalizados para negócios que desejam fortalecer sua presença digital.">
+
+    <meta name="theme-color" content="#08070c">
+    <meta property="og:title" content="HN Studio — Experiências Digitais">
+    <meta property="og:description" content="Design e desenvolvimento web para transformar ideias em experiências digitais.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <script src="js/script.js" defer></script>
 </head>
+
 <body>
 
-    <header class="header">
-        <a href="#" class="logo">HN<span>.</span>STUDIO</a>
+<header class="header">
+    <a href="#inicio" class="logo" aria-label="HN Studio - Início">
+        HN<span>.</span>STUDIO
+    </a>
 
-        <nav class="nav">
-            <a href="#inicio">Início</a>
-            <a href="#servicos">Serviços</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#contato">Contato</a>
-        </nav>
+    <nav class="nav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#processo">Processo</a>
+        <a href="#planos">Investimento</a>
+    </nav>
 
-        <a href="mailto:contato.hnstudio@gmail.com?subject=Orcamento%20HN%20Studio" class="header-button" target="_blank" rel="noopener noreferrer">Solicitar orçamento ↗</a>
-    </header>
+    <a href="#contato" class="header-button">Vamos conversar <span>↗</span></a>
+</header>
 
-    <main>
-        <section class="hero" id="inicio">
-            <div class="hero-content">
-                <span class="eyebrow">WEB DESIGN & DEVELOPMENT</span>
+<main>
 
-                <h1>Ideias que se tornam<br>
-                    <span>experiências digitais.</span>
-                </h1>
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-glow"></div>
 
+        <div class="hero-content">
+            <div class="eyebrow">
+                <span class="status-dot"></span>
+                DIGITAL DESIGN & DEVELOPMENT
+            </div>
+
+            <h1>
+                Sua presença digital.
+                <span>Em outro nível.</span>
+            </h1>
+
+            <p>
+                Desenvolvemos experiências digitais que unem design,
+                tecnologia e estratégia para apresentar negócios
+                de maneira profissional na internet.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#contato" class="button primary">
+                    Iniciar um projeto <span>↗</span>
+                </a>
+                <a href="#projetos" class="button secondary">
+                    Explorar projetos
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <span>DESIGN</span>
+                <i></i>
+                <span>TECNOLOGIA</span>
+                <i></i>
+                <span>EXPERIÊNCIA</span>
+            </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+            <div class="visual-frame">
+                <div class="visual-top">
+                    <div class="window-dots"><i></i><i></i><i></i></div>
+                    <span>HN_STUDIO / DIGITAL</span>
+                </div>
+                <div class="visual-content">
+                    <span class="visual-label">BUILT FOR WHAT COMES NEXT</span>
+                    <div class="visual-symbol">HN<span>.</span></div>
+                    <div class="visual-line"></div>
+                    <div class="visual-caption">IDEAS INTO EXPERIENCES.</div>
+                </div>
+                <div class="visual-bottom">
+                    <span>DESIGN × DEVELOPMENT</span>
+                    <span>001 / 026</span>
+                </div>
+            </div>
+            <div class="visual-orbit"></div>
+        </div>
+    </section>
+
+    <!-- INTRODUÇÃO -->
+    <section class="intro-section">
+        <div class="section-label">01 / NOSSA PROPOSTA</div>
+        <div class="intro-content">
+            <h2>
+                Não é apenas sobre estar na internet.
+                É sobre <span>como seu negócio é apresentado.</span>
+            </h2>
+            <p>
+                Um site bem construído pode fortalecer a imagem de uma
+                empresa, apresentar seus serviços e facilitar o contato
+                com novos clientes. É nisso que concentramos nosso trabalho.
+            </p>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="services section" id="servicos">
+        <div class="section-heading">
+            <div>
+                <div class="section-label">02 / O QUE FAZEMOS</div>
+                <h2>Soluções digitais<br><span>para o seu negócio.</span></h2>
+            </div>
+            <p>
+                Cada projeto parte de uma necessidade.
+                Desenvolvemos soluções considerando os objetivos
+                e a identidade de cada negócio.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <article class="service-card">
+                <div class="card-number">01</div>
+                <div class="service-icon"><span>↗</span></div>
+                <h3>Sites institucionais</h3>
                 <p>
-                    Criamos sites modernos, personalizados e responsivos
-                    para transformar a presença digital de negócios.
+                    Apresente sua empresa, seus serviços e suas informações
+                    em um espaço profissional na internet.
                 </p>
-
-                <div class="hero-buttons">
-                    <a href="#projetos" class="button primary">Conheça nossos projetos</a>
-                    <a href="#contato" class="button secondary">Entre em contato</a>
-                </div>
-            </div>
-
-            <div class="hero-decoration">
-                <span>HN</span>
-                <div class="orbit"></div>
-            </div>
-        </section>
-
-        <section class="services" id="servicos">
-            <span class="eyebrow">O QUE FAZEMOS</span>
-            <h2>Soluções para sua presença digital.</h2>
-
-            <div class="service-grid">
-                <article class="service-card">
-                    <h3>Sites personalizados</h3>
-                    <p>Projetos desenvolvidos de acordo com a identidade de cada negócio.</p>
-                </article>
-
-                <article class="service-card">
-                    <h3>Design moderno</h3>
-                    <p>Interfaces organizadas, intuitivas e visualmente atraentes.</p>
-                </article>
-
-                <article class="service-card">
-                    <h3>Design responsivo</h3>
-                    <p>Experiências adaptadas para celulares, tablets e computadores.</p>
-                </article>
-            </div>
-        </section>
-
-        <section class="projects" id="projetos">
-            <span class="eyebrow">PORTFÓLIO</span>
-            <h2>Projetos em destaque.</h2>
-            <p>Conheça alguns dos projetos desenvolvidos pela HN Studio.</p>
-
-            <article class="project-card">
-                <div class="project-preview">
-                    <span>BLACK CROWN</span>
-                    <small>BARBER SHOP</small>
-                </div>
-                <div class="project-info">
-                    <span class="eyebrow">PROJETO 001 · DEMONSTRAÇÃO</span>
-                    <h3>Black Crown Barber</h3>
-                    <p>Um conceito de site para barbearia, com identidade visual sofisticada, apresentação de serviços e agendamento.</p>
-                    <a href="projetos/black-crown/index.html" class="button primary">Visualizar projeto ↗</a>
-                </div>
+                <a href="#contato">Conversar sobre um site <span>→</span></a>
             </article>
 
-            <article class="project-card">
-                <div class="project-preview vera-preview">
-                    <span>VÉRA</span>
-                    <small>BISTRO & GASTRONOMIA</small>
-                </div>
-                <div class="project-info">
-                    <span class="eyebrow">PROJETO 002 · DEMONSTRAÇÃO</span>
-                    <h3>Véra Bistrô</h3>
-                    <p>Um conceito gastronômico com cardápio interativo, filtros por categoria, carrinho e finalização demonstrativa.</p>
-                    <a href="projetos/vera-bistro/index.html" class="button primary">Visualizar projeto ↗</a>
-                </div>
+            <article class="service-card">
+                <div class="card-number">02</div>
+                <div class="service-icon"><span>◈</span></div>
+                <h3>Landing pages</h3>
+                <p>
+                    Páginas desenvolvidas com foco em uma oferta,
+                    campanha, produto ou objetivo específico.
+                </p>
+                <a href="#contato">Criar uma página <span>→</span></a>
             </article>
-        </section>
 
-        <section class="pricing" id="planos">
-            <span class="eyebrow">INVESTIMENTO</span>
-            <h2>Planos para tirar sua ideia do papel.</h2>
-            <p class="pricing-description">Soluções para diferentes necessidades, com qualidade e atenção aos detalhes.</p>
+            <article class="service-card">
+                <div class="card-number">03</div>
+                <div class="service-icon"><span>⌘</span></div>
+                <h3>Soluções personalizadas</h3>
+                <p>
+                    Interfaces e funcionalidades planejadas conforme
+                    as necessidades particulares de cada projeto.
+                </p>
+                <a href="#contato">Apresentar uma ideia <span>→</span></a>
+            </article>
 
-            <div class="pricing-grid">
-                <article class="pricing-card">
-                    <span class="eyebrow">PARA COMEÇAR</span>
-                    <h3>Essencial</h3>
-                    <p class="pricing-price">A partir de <strong>R$ 399</strong></p>
-                    <p>Ideal para apresentar seu negócio na internet.</p>
-                    <ul>
-                        <li>Site de página única</li>
-                        <li>Design adaptado para celular</li>
-                        <li>Informações do negócio</li>
-                        <li>Botão de WhatsApp</li>
-                    </ul>
-                    <a href="mailto:contato.hnstudio@gmail.com?subject=Orcamento%20HN%20Studio" class="button secondary" target="_blank" rel="noopener noreferrer">Tenho interesse ↗</a>
-                </article>
+        </div>
+    </section>
 
-                <article class="pricing-card featured">
-                    <span class="eyebrow">MAIS COMPLETO</span>
-                    <h3>Profissional</h3>
-                    <p class="pricing-price">A partir de <strong>R$ 799</strong></p>
-                    <p>Para negócios que precisam de uma presença digital mais completa.</p>
-                    <ul>
-                        <li>Até 5 páginas</li>
-                        <li>Design adaptado para celular</li>
-                        <li>Galeria de imagens</li>
-                        <li>Seção de serviços</li>
-                        <li>Contato pelo WhatsApp</li>
-                    </ul>
-                    <a href="mailto:contato.hnstudio@gmail.com?subject=Orcamento%20HN%20Studio" class="button primary" target="_blank" rel="noopener noreferrer">Tenho interesse ↗</a>
-                </article>
-
-                <article class="pricing-card">
-                    <span class="eyebrow">DO SEU JEITO</span>
-                    <h3>Personalizado</h3>
-                    <p class="pricing-price"><strong>Sob consulta</strong></p>
-                    <p>Projetos exclusivos, planejados conforme as necessidades do seu negócio.</p>
-                    <ul>
-                        <li>Funcionalidades específicas</li>
-                        <li>Estrutura personalizada</li>
-                        <li>Recursos adicionais</li>
-                        <li>Orçamento sob medida</li>
-                    </ul>
-                    <a href="mailto:contato.hnstudio@gmail.com?subject=Orcamento%20HN%20Studio" class="button secondary" target="_blank" rel="noopener noreferrer">Conversar sobre meu projeto ↗</a>
-                </article>
+    <!-- PORTFÓLIO -->
+    <section class="projects section" id="projetos">
+        <div class="section-heading">
+            <div>
+                <div class="section-label">03 / PORTFÓLIO</div>
+                <h2>Ideias transformadas<br><span>em projetos digitais.</span></h2>
             </div>
-        </section>
+            <p>
+                Conheça projetos demonstrativos que exploram diferentes
+                identidades, experiências e possibilidades de desenvolvimento.
+            </p>
+        </div>
 
-        <section class="contact" id="contato">
-            <span class="eyebrow">VAMOS CRIAR ALGO?</span>
-            <h2>Sua próxima ideia começa aqui.</h2>
-            <p>Tem uma ideia ou precisa de um site para seu negócio? Vamos conversar e encontrar a melhor solução.</p>
-            <div class="hero-buttons" style="justify-content: center;">
-                <a href="mailto:contato.hnstudio@gmail.com?subject=Orcamento%20HN%20Studio" class="button primary" target="_blank" rel="noopener noreferrer">Solicitar um orçamento ↗</a>
+        <article class="project-card">
+            <a href="projetos/black-crown/index.html"
+               class="project-image black-crown-preview"
+               aria-label="Visualizar projeto Black Crown Barber">
+                <div class="project-browser">
+                    <div class="browser-bar">
+                        <span></span><span></span><span></span>
+                        <small>blackcrown.demo</small>
+                    </div>
+                    <div class="black-crown-content">
+                        <small>BARBER SHOP</small>
+                        <strong>BLACK<br>CROWN.</strong>
+                        <span>STYLE IS AN ATTITUDE.</span>
+                    </div>
+                </div>
+            </a>
+
+            <div class="project-info">
+                <div class="project-meta">
+                    <span>PROJETO 001</span>
+                    <span>DEMONSTRAÇÃO</span>
+                </div>
+                <h3>Black Crown Barber</h3>
+                <p>
+                    Conceito digital para uma barbearia, explorando
+                    identidade visual, apresentação de serviços e
+                    experiência de agendamento.
+                </p>
+                <a href="projetos/black-crown/index.html" class="text-link">
+                    Explorar projeto <span>↗</span>
+                </a>
             </div>
-        </section>
-    </main>
+        </article>
 
-    <footer>
-        <a href="#" class="logo">HN<span>.</span>STUDIO</a>
-        <p>© 2026 HN Studio. Todos os direitos reservados.</p>
-    </footer>
+        <article class="project-card reverse">
+            <a href="projetos/vera-bistro/index.html"
+               class="project-image vera-preview"
+               aria-label="Visualizar projeto Véra Bistrô">
+                <div class="vera-art">
+                    <small>GASTRONOMIA & EXPERIÊNCIA</small>
+                    <strong>VÉRA</strong>
+                    <span>BISTRÔ</span>
+                    <div class="vera-decoration">✳</div>
+                </div>
+            </a>
 
-    <script src="js/script.js" defer></script>
+            <div class="project-info">
+                <div class="project-meta">
+                    <span>PROJETO 002</span>
+                    <span>DEMONSTRAÇÃO</span>
+                </div>
+                <h3>Véra Bistrô</h3>
+                <p>
+                    Experiência gastronômica demonstrativa com cardápio
+                    interativo, categorias, carrinho e finalização ilustrativa.
+                </p>
+                <a href="projetos/vera-bistro/index.html" class="text-link">
+                    Explorar projeto <span>↗</span>
+                </a>
+            </div>
+        </article>
+
+        <p class="portfolio-note">
+            Os projetos apresentados são demonstrações de conceito,
+            não declarações de contratos ou clientes atendidos.
+        </p>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="process section" id="processo">
+        <div class="section-label">04 / COMO TRABALHAMOS</div>
+        <div class="section-heading">
+            <div>
+                <h2>Do primeiro contato<br><span>à entrega do projeto.</span></h2>
+            </div>
+            <p>
+                Um processo organizado ajuda a manter expectativas claras
+                e permite acompanhar cada etapa do desenvolvimento.
+            </p>
+        </div>
+
+        <div class="process-grid">
+            <article class="process-item">
+                <span>01</span>
+                <h3>Conversa</h3>
+                <p>Entendemos sua ideia, seu negócio e o que você precisa.</p>
+            </article>
+            <article class="process-item">
+                <span>02</span>
+                <h3>Planejamento</h3>
+                <p>Definimos escopo, funcionalidades, prazo e investimento.</p>
+            </article>
+            <article class="process-item">
+                <span>03</span>
+                <h3>Desenvolvimento</h3>
+                <p>Construímos a solução e apresentamos sua evolução.</p>
+            </article>
+            <article class="process-item">
+                <span>04</span>
+                <h3>Entrega</h3>
+                <p>Realizamos verificações e entregamos o projeto combinado.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- PLANOS -->
+    <section class="pricing section" id="planos">
+        <div class="section-label">05 / INVESTIMENTO</div>
+        <div class="section-heading">
+            <div>
+                <h2>Um ponto de partida<br><span>para cada projeto.</span></h2>
+            </div>
+            <p>
+                Valores iniciais de referência. O orçamento final depende
+                do escopo, das funcionalidades e das necessidades do projeto.
+            </p>
+        </div>
+
+        <div class="pricing-grid">
+
+            <article class="pricing-card">
+                <span class="plan-label">PARA COMEÇAR</span>
+                <h3>Essencial</h3>
+                <p class="plan-description">
+                    Para negócios que precisam de uma apresentação
+                    profissional na internet.
+                </p>
+                <div class="price">R$ 399<span> / a partir de</span></div>
+                <div class="plan-divider"></div>
+                <ul>
+                    <li>Site de página única</li>
+                    <li>Design responsivo</li>
+                    <li>Apresentação do negócio</li>
+                    <li>Seções de informações e serviços</li>
+                    <li>Botão de contato</li>
+                </ul>
+                <a href="mailto:contato.hnstudio@gmail.com?subject=Interesse%20no%20plano%20Essencial"
+                   class="button secondary">Solicitar orçamento ↗</a>
+            </article>
+
+            <article class="pricing-card featured">
+                <span class="plan-label">MAIS COMPLETO</span>
+                <h3>Profissional</h3>
+                <p class="plan-description">
+                    Para empresas que precisam de uma presença digital
+                    mais abrangente.
+                </p>
+                <div class="price">R$ 799<span> / a partir de</span></div>
+                <div class="plan-divider"></div>
+                <ul>
+                    <li>Até 5 páginas</li>
+                    <li>Design responsivo</li>
+                    <li>Galeria de imagens</li>
+                    <li>Seção de serviços</li>
+                    <li>Formas de contato</li>
+                    <li>Estrutura personalizada</li>
+                </ul>
+                <a href="mailto:contato.hnstudio@gmail.com?subject=Interesse%20no%20plano%20Profissional"
+                   class="button primary">Solicitar orçamento ↗</a>
+            </article>
+
+            <article class="pricing-card">
+                <span class="plan-label">SOB MEDIDA</span>
+                <h3>Personalizado</h3>
+                <p class="plan-description">
+                    Para ideias que precisam de funcionalidades
+                    e estruturas específicas.
+                </p>
+                <div class="price custom-price">Sob consulta</div>
+                <div class="plan-divider"></div>
+                <ul>
+                    <li>Planejamento individual</li>
+                    <li>Funcionalidades específicas</li>
+                    <li>Estrutura personalizada</li>
+                    <li>Recursos adicionais</li>
+                    <li>Escopo definido em proposta</li>
+                </ul>
+                <a href="mailto:contato.hnstudio@gmail.com?subject=Projeto%20personalizado"
+                   class="button secondary">Conversar sobre o projeto ↗</a>
+            </article>
+
+        </div>
+
+        <p class="pricing-note">
+            Os valores são referências iniciais. Hospedagem, domínio,
+            serviços externos e funcionalidades adicionais podem ter
+            custos separados, definidos previamente na proposta.
+        </p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section">
+        <div class="section-label">06 / DÚVIDAS FREQUENTES</div>
+        <div class="section-heading">
+            <div>
+                <h2>Antes de começar,<br><span>algumas respostas.</span></h2>
+            </div>
+        </div>
+
+        <div class="faq-list">
+            <details>
+                <summary>Como faço para solicitar um orçamento?</summary>
+                <p>Entre em contato e conte um pouco sobre seu negócio e sua ideia. Vamos entender as necessidades antes de apresentar uma proposta.</p>
+            </details>
+
+            <details>
+                <summary>Os sites funcionam em celulares?</summary>
+                <p>Sim. Os projetos são planejados para se adaptar a diferentes tamanhos de tela, incluindo celulares, tablets e computadores.</p>
+            </details>
+
+            <details>
+                <summary>Posso solicitar funcionalidades específicas?</summary>
+                <p>Sim. Podemos avaliar funcionalidades adicionais e projetos personalizados, considerando a viabilidade técnica e o escopo necessário.</p>
+            </details>
+
+            <details>
+                <summary>Quanto tempo leva para desenvolver um site?</summary>
+                <p>O prazo depende do tamanho e da complexidade do projeto. Ele será definido na proposta, considerando também o envio dos materiais necessários.</p>
+            </details>
+
+            <details>
+                <summary>O domínio e a hospedagem estão incluídos?</summary>
+                <p>Esses itens são avaliados conforme o projeto. Eventuais custos de domínio, hospedagem e serviços externos serão informados antes da contratação.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contact section" id="contato">
+        <div class="contact-glow"></div>
+        <div class="section-label">07 / VAMOS CONVERSAR?</div>
+        <h2>Seu próximo projeto<br><span>começa com uma ideia.</span></h2>
+        <p>
+            Conte o que você deseja construir.
+            Vamos conversar sobre as possibilidades.
+        </p>
+        <a href="mailto:contato.hnstudio@gmail.com?subject=Vamos%20conversar%20-%20HN%20Studio"
+           class="button primary">
+            Falar com a HN Studio <span>↗</span>
+        </a>
+        <div class="contact-email">contato.hnstudio@gmail.com</div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="#inicio" class="logo">HN<span>.</span>STUDIO</a>
+    <p>© 2026 HN Studio. Todos os direitos reservados.</p>
+    <a href="#inicio" class="back-top">Voltar ao início ↑</a>
+</footer>
+
 </body>
 </html>
